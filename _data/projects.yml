@@ -1,0 +1,18 @@
+- name: SmartAgent
+  repo: llm-agent
+  topic: Agent architecture
+  url: https://github.com/fr0ster/llm-agent
+  description: A composable LLM pipeline framework available as embeddable libraries and an HTTP server compatible with OpenAI and Anthropic clients. Its architecture separates pipeline orchestration, model providers, retrieval strategies and MCP connections behind replaceable interfaces.
+  features: [Configurable pipelines, Durable run state, Pluggable retrieval and MCP]
+- name: Cloud LLM Hub
+  repo: cloud-llm-hub
+  topic: Enterprise AI
+  url: https://github.com/fr0ster/cloud-llm-hub
+  description: A knowledge-oriented enterprise agent hub for SAP technical teams. It combines SAP connectivity, MCP tools and reusable organizational knowledge, with role-based boundaries and support for cloud and on-premise landscapes.
+  features: [SAP BTP integration, Organizational knowledge, OpenAI and Anthropic API compatibility]
+- name: MCP ABAP ADT
+  repo: mcp-abap-adt
+  topic: Open integration
+  url: https://github.com/fr0ster/mcp-abap-adt
+  description: A Model Context Protocol server connecting AI assistants to SAP ABAP Development Tools. It supports repository exploration, development, testing and transport workflows on supported SAP systems, with read-only variants and configurable access restrictions.
+  features: [ABAP repository analysis, ABAP Unit and ATC, Read-only server variants]

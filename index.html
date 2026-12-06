@@ -1,0 +1,25 @@
+---
+title: Home
+description: Engineering Intelligence — technical writing by Oleksii Kyslytsia.
+---
+<section class="hero">
+  <div class="eyebrow"><span class="status-dot"></span> A technical journal by Oleksii Kyslytsia</div>
+  <h1>Engineering<br><span>Intelligence.</span></h1>
+  <p class="lead">Exploring how intelligent systems are designed, integrated and maintained — from agent architecture to enterprise SAP engineering.</p>
+  <div class="actions"><a class="button" href="{{ '/articles/' | relative_url }}">Read articles →</a><a class="button secondary" href="{{ '/projects/' | relative_url }}">Explore projects</a></div>
+</section>
+<section class="section">
+  <div class="section-heading"><div><p class="eyebrow">The journal</p><h2>Latest articles</h2></div><a href="{{ '/articles/' | relative_url }}">All articles →</a></div>
+  {% for post in site.posts limit: 5 %}{% include post-card.html post=post %}{% else %}<div class="empty"><h3>The journal is ready.</h3><p>Articles will appear here when published. Follow the <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a> for updates.</p></div>{% endfor %}
+</section>
+<section class="section">
+  <p class="eyebrow">Areas of inquiry</p><h2>What I write about</h2>
+  <div class="topic-grid">
+    <div><span>01</span><h3>Agentic systems</h3><p>AI agent architecture and orchestration.</p></div>
+    <div><span>02</span><h3>Enterprise AI &amp; SAP</h3><p>Engineering intelligence into enterprise landscapes.</p></div>
+    <div><span>03</span><h3>Context engineering</h3><p>RAG, memory and organizational knowledge.</p></div>
+    <div><span>04</span><h3>Open integration</h3><p>MCP, interoperability and open standards.</p></div>
+    <div><span>05</span><h3>AI-assisted development</h3><p>Human judgment and software engineering workflows.</p></div>
+    <div><span>06</span><h3>Technology independence</h3><p>Open-source, composable and portable architecture.</p></div>
+  </div>
+</section>

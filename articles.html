@@ -1,0 +1,13 @@
+---
+title: Articles
+permalink: /articles/
+description: Chronological archive of Engineering Intelligence articles, organized by categories and tags.
+---
+<div class="page-intro"><p class="eyebrow">The journal</p><h1>Articles</h1><p class="lead">Technical essays, architectural notes and engineering perspectives.</p></div>
+{% if site.posts.size > 0 %}
+<section aria-label="Article archive">{% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}</section>
+<section class="section taxonomy"><h2>Categories</h2>{% assign categories = site.categories | sort %}{% for category in categories %}<h3 id="category-{{ category[0] | slugify }}">{{ category[0] | escape }}</h3><ul>{% for post in category[1] %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endfor %}</ul>{% endfor %}</section>
+<section class="section taxonomy"><h2>Tags</h2>{% assign tags = site.tags | sort %}{% for tag in tags %}<h3 id="tag-{{ tag[0] | slugify }}">{{ tag[0] | escape }}</h3><ul>{% for post in tag[1] %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endfor %}</ul>{% endfor %}</section>
+{% else %}
+<div class="empty"><h2>No articles published yet.</h2><p>Subscribe via <a href="{{ '/feed.xml' | relative_url }}">RSS</a> to follow future publications.</p></div>
+{% endif %}

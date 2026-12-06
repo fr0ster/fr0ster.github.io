@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-row">
+      <a href="{{ '/' | relative_url }}" class="wordmark"><span class="mark" aria-hidden="true">EI</span><span>Engineering Intelligence</span></a>
+      <nav aria-label="Main navigation">
+        {% for item in site.data.navigation %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif page.layout == 'post' and item.url == '/articles/' %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+        <button id="theme-toggle" type="button" hidden aria-label="Toggle color theme">Theme</button>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell main">{{ content }}</main>
+  <footer class="site-footer">
+    <div class="shell footer-row"><span>© {{ site.time | date: '%Y' }} {{ site.author.name }} · Engineering Intelligence</span><span><a href="https://github.com/fr0ster">GitHub</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></span></div>
+  </footer>
+  {% if page.layout == 'post' or page.mermaid %}
+  <script type="module" src="{{ '/assets/js/diagrams.js' | relative_url }}"></script>
+  {% endif %}
+</body>
+</html>

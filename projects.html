@@ -1,0 +1,7 @@
+---
+title: Projects
+permalink: /projects/
+description: Open-source software projects by Oleksii Kyslytsia.
+---
+<div class="page-intro"><p class="eyebrow">Open source</p><h1>Projects</h1><p class="lead">Software exploring composable AI systems and open integration with enterprise engineering.</p></div>
+<div class="projects">{% for project in site.data.projects %}<article class="project"><p class="eyebrow">{{ project.topic }}</p><h2>{{ project.name }}</h2><p class="repo-name">fr0ster/{{ project.repo }}</p><p>{{ project.description }}</p><ul class="chips">{% for feature in project.features %}<li>{{ feature }}</li>{% endfor %}</ul><a href="{{ project.url }}">GitHub repository & documentation ↗</a></article>{% endfor %}</div>

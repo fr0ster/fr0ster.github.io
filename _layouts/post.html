@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<article class="prose">
+  <a class="eyebrow" href="{{ '/articles/' | relative_url }}">← All articles</a>
+  <header class="article-header">
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
+    <p class="meta">{{ site.author.name }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time> · {% include reading-time.html content=content %}</p>
+    <div class="chips">{% for category in page.categories %}<a href="{{ '/articles/' | relative_url }}#category-{{ category | slugify }}">{{ category | escape }}</a>{% endfor %}{% for tag in page.tags %}<a href="{{ '/articles/' | relative_url }}#tag-{{ tag | slugify }}">{{ tag | escape }}</a>{% endfor %}</div>
+  </header>
+  <div class="article-body">{{ content }}</div>
+  <nav class="article-nav" aria-label="Article navigation">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← Older<br>{{ page.previous.title | escape }}</a>{% endif %}
+    {% if page.next %}<a href="{{ page.next.url | relative_url }}">Newer →<br>{{ page.next.title | escape }}</a>{% endif %}
+  </nav>
+</article>

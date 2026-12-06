@@ -1,0 +1,41 @@
+title: Engineering Intelligence
+description: Technical writing on agentic systems, enterprise AI, SAP engineering, context engineering and open architecture.
+url: https://fr0ster.github.io
+baseurl: ""
+lang: en
+author:
+  name: Oleksii Kyslytsia
+  url: https://github.com/fr0ster
+image: /assets/images/social.png
+twitter:
+  card: summary_large_image
+markdown: kramdown
+highlighter: rouge
+permalink: /articles/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+      image: /assets/images/social.png
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: Oleksii Kyslytsia
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - AGENTS.md
+  - scripts
+  - package.json
+  - package-lock.json
+  - node_modules
+  - vendor
+  - docs
