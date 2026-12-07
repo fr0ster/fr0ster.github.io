@@ -37,6 +37,8 @@ tags: [MCP, RAG]
 
 Write the body in Markdown. Use fenced code blocks with language identifiers, including `mermaid` for diagrams. Place article assets under `assets/images/articles/<slug>/`; reference them with root-relative paths and add meaningful alternative text. Set `image: /assets/images/articles/<slug>/cover.png` to override the default social preview. Use 1200 × 630 pixel preview images. Dates and filenames determine chronology; reading time is calculated automatically.
 
+For an article with a matching print edition, set `print_edition: true` to use its compact heading and table styles. Keep the text and tables in Markdown. Original figures can use HTML `figure` and `figcaption` elements with descriptive alt text and a link to the full-resolution image.
+
 Do not create empty or placeholder posts. Preview locally before pushing.
 
 ## Deployment

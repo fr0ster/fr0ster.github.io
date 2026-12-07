@@ -29,6 +29,9 @@ defaults:
       layout: post
       author: Oleksii Kyslytsia
 exclude:
+  - SAP-North-Star-comparative-analysis.pdf
+  - convergent-evolution-in-agent-architecture.pdf
+  - convergent-evolution-in-agent-architecture.md
   - Gemfile
   - Gemfile.lock
   - README.md

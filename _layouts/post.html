@@ -1,12 +1,13 @@
 ---
 layout: default
 ---
-<article class="prose">
+<article class="prose{% if page.print_edition %} print-edition{% endif %}">
   <a class="eyebrow" href="{{ '/articles/' | relative_url }}">← All articles</a>
   <header class="article-header">
     <h1>{{ page.title | escape }}</h1>
-    {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
-    <p class="meta">{{ site.author.name }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time> · {% include reading-time.html content=content %}</p>
+    {% if page.description and page.print_edition != true %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
+    {% if page.print_edition %}{% assign date_format = "%B %Y" %}{% else %}{% assign date_format = "%b %-d, %Y" %}{% endif %}
+    <p class="meta">{{ site.author.name }} · <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: date_format }}</time> · {% include reading-time.html content=content %}</p>
     <div class="chips">{% for category in page.categories %}<a href="{{ '/articles/' | relative_url }}#category-{{ category | slugify }}">{{ category | escape }}</a>{% endfor %}{% for tag in page.tags %}<a href="{{ '/articles/' | relative_url }}#tag-{{ tag | slugify }}">{{ tag | escape }}</a>{% endfor %}</div>
   </header>
   <div class="article-body">{{ content }}</div>
