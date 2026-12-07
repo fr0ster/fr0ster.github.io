@@ -47,7 +47,7 @@ The first documented stable version of llm-agent precedes the earliest identifie
 SAP describes four principal layers. The independent ecosystem has comparable functional boundaries, although the mapping is not one-to-one.
 
 <figure>
-  <a href="/assets/images/articles/convergent-evolution-in-software-architecture/figure-1.png"><img src="/assets/images/articles/convergent-evolution-in-software-architecture/figure-1.png" width="1536" height="858" loading="lazy" alt="Five pairs of layers link Joule to clients, agents to llm-agent, foundation services to retrieval and model adapters, platform services to the Hub, and APIs to ABAP tools."></a>
+  <a href="/assets/images/articles/convergent-evolution-in-software-architecture/figure-1.png"><img src="/assets/images/articles/convergent-evolution-in-software-architecture/figure-1.png" width="1540" height="840" loading="lazy" alt="Five pairs of layers link Joule to clients, agents to llm-agent, foundation services to retrieval and model adapters, platform services to the Hub, and APIs to ABAP tools."></a>
   <figcaption>Figure 1. Functional correspondence, not an assertion of product equivalence.</figcaption>
 </figure>
 
@@ -90,7 +90,7 @@ A central idea in North Star is harness engineering: the model is only one compo
 The llm-agent framework addresses related concerns through SmartAgent, SmartAgentBuilder, IPipeline, ContextAssembler, ToolPolicyGuard, provider contracts such as ILlm, IRag and IEmbedder, configurable retrieval and independently composed execution stages. Its documentation describes linear, DAG, cyclic, planned, deep-stepper and controller pipelines.
 
 <figure>
-  <a href="/assets/images/articles/convergent-evolution-in-software-architecture/figure-2.png"><img src="/assets/images/articles/convergent-evolution-in-software-architecture/figure-2.png" width="1536" height="666" loading="lazy" alt="Two parallel flows compare SAP intent, assistant, agents, capabilities and outcome with a request passing through coordination, planning, execution, tools and review."></a>
+  <a href="/assets/images/articles/convergent-evolution-in-software-architecture/figure-2.png"><img src="/assets/images/articles/convergent-evolution-in-software-architecture/figure-2.png" width="1540" height="655" loading="lazy" alt="Two parallel flows compare SAP intent, assistant, agents, capabilities and outcome with a request passing through coordination, planning, execution, tools and review."></a>
   <figcaption>Figure 2. Representative orchestration patterns; actual pipelines vary by configuration.</figcaption>
 </figure>
 
@@ -111,7 +111,7 @@ Its conceptual knowledge model consists of three domains:
 | Pair Programming RAG | Decisions, accepted approaches and lessons from human-AI collaboration |
 
 <figure>
-  <a href="/assets/images/articles/convergent-evolution-in-software-architecture/figure-3.png"><img src="/assets/images/articles/convergent-evolution-in-software-architecture/figure-3.png" width="1536" height="696" loading="lazy" alt="A new task leads to human and AI collaboration, a validated outcome, captured knowledge and retrieval for a future task."></a>
+  <a href="/assets/images/articles/convergent-evolution-in-software-architecture/figure-3.png"><img src="/assets/images/articles/convergent-evolution-in-software-architecture/figure-3.png" width="1372" height="628" loading="lazy" alt="A new task leads to human and AI collaboration, a validated outcome, captured knowledge and retrieval for a future task."></a>
   <figcaption>Figure 3. A conceptual knowledge flywheel; persistence and promotion require appropriate organizational controls.</figcaption>
 </figure>
 
@@ -155,7 +155,7 @@ These mechanisms distinguish reasoning from execution. A model can determine wha
 Cloud LLM Hub does not duplicate ABAP tool logic. It integrates mcp-abap-adt through two documented runtime paths: raw MCP exposure and agent execution through embedded handlers.
 
 <figure>
-  <a href="/assets/images/articles/convergent-evolution-in-software-architecture/figure-4.png"><img src="/assets/images/articles/convergent-evolution-in-software-architecture/figure-4.png" width="1536" height="594" loading="lazy" alt="A client enters the Hub through raw MCP or SmartAgent. Both can use ABAP handlers. SmartAgent also uses models and retrieval."></a>
+  <a href="/assets/images/articles/convergent-evolution-in-software-architecture/figure-4.png"><img src="/assets/images/articles/convergent-evolution-in-software-architecture/figure-4.png" width="1540" height="585" loading="lazy" alt="A client enters the Hub through raw MCP or SmartAgent. Both can use ABAP handlers. SmartAgent also uses models and retrieval."></a>
   <figcaption>Figure 4. Hub runtime paths.</figcaption>
 </figure>
 
@@ -194,7 +194,7 @@ A useful decision record should identify the problem, supporting evidence, alter
 A2A is a potential complement to MCP, rather than a replacement. It could enable a specialized engineering agent to receive delegated tasks from other agents without requiring those consumers to understand ABAP-specific operations.
 
 <figure>
-  <a href="/assets/images/articles/convergent-evolution-in-software-architecture/figure-5.png"><img src="/assets/images/articles/convergent-evolution-in-software-architecture/figure-5.png" width="1536" height="501" loading="lazy" alt="Proposed delegation from external agents and access from IDE clients reach Cloud LLM Hub. Its llm-agent runtime uses ABAP capabilities and enterprise knowledge."></a>
+  <a href="/assets/images/articles/convergent-evolution-in-software-architecture/figure-5.png"><img src="/assets/images/articles/convergent-evolution-in-software-architecture/figure-5.png" width="1540" height="507" loading="lazy" alt="Proposed delegation from external agents and access from IDE clients reach Cloud LLM Hub. Its llm-agent runtime uses ABAP capabilities and enterprise knowledge."></a>
   <figcaption>Figure 5. Proposed integration direction; A2A interoperability is not claimed as an existing Hub feature.</figcaption>
 </figure>
 
